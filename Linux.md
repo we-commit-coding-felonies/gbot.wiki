@@ -17,6 +17,6 @@ If you did everything right, the bot should now be running, ready for use, on yo
 
 From here, you can customize the bot in pretty much any way you see fit. For example:
 
-* Remove unwanted commands from the bot
+* [Remove unwanted commands from the bot](https://github.com/solunareclipse1/gbot/wiki/Removing-commands)
 
 * Adding new commands to the bot
