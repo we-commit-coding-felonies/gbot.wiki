@@ -19,4 +19,4 @@ From here, you can customize the bot in pretty much any way you see fit. For exa
 
 * [Remove unwanted commands from the bot](https://github.com/solunareclipse1/gbot/wiki/Removing-commands)
 
-* Adding new commands to the bot
+* [Adding new commands to the bot](https://github.com/solunareclipse1/gbot/wiki/Adding-and-Editing-Commands)
