@@ -151,7 +151,7 @@ if arg1 == 9 and arg2 == 10:
 This if statement checks to see if `arg1` is 9, and `arg2` is 10. If both are, it outputs an embed containing a special message. Embed parameters are:
 * `title`: The text shown at the top of the embed.
 * `description`: The text in the embed, shown before the `body` text.
-* `sections`: A list of different sections to be in the embed.
+* `sections`: A list of different sections to be in the embed, follows the format `(title,content)`.
 * `body`: A list of entries, they should be separated by `<hr>`, follows the same order as `sections`.
 * `color` or `colour`: A discord.Colour object that overrides the default color, which is the vertical bar on the left of the embed.
 * `url`: A webpage to link to.
