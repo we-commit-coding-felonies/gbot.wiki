@@ -21,10 +21,9 @@ class exampleCog(commands.Cog):
         ## Help stuff
         self.hidden = False
         self.category = category.getCategory(self.__module__)
-        self.qualified_name = 'exampleCommand'
         self.description = "Adds numbers together but is overly finnicky about it."
         self.usage = f"""
-        {config.cfg['options']['prefix']}add <first number> <second number>
+        {config.cfg['options']['prefix']}exampleCommand <first number> <second number>
         """
 
         ## Config stuff
@@ -103,7 +102,7 @@ class exampleCog(commands.Cog):
     def __init__(self, bot):
         self.bot = bot
 ```
-This defines what the class is called and lets us refer to the bot later in the file as "self.bot".
+This defines what the class is called (which is also what is shown in the help command) and lets us refer to the bot later in the file as `self.bot`.
 
 <br />
 
@@ -111,7 +110,6 @@ This defines what the class is called and lets us refer to the bot later in the 
 ## Help stuff
 self.hidden = False
 self.category = category.getCategory(self.__module__)
-self.qualified_name = 'exampleCommand'
 self.description = "Adds numbers together but is overly finnicky about it."
 self.usage = f"""
 {config.cfg['options']['prefix']}exampleCommand <first number> <second number>
@@ -120,7 +118,6 @@ self.usage = f"""
 This section is where you should put things that the help command will use to display the command in the help menu. The options here are:
 * `self.hidden`: If true, this command will NOT show up in help.
 * `self.category`: If you want your command to be put into a category, you need this. The stuff after the `=` automatically sets the category to the subfolder the file is in, or `Misc` if it is not in one.
-* `self.qualified_name`: What the command is called in help. If not given, uses the name of the class.
 * `self.description`: A short description that appears with the commands name in help.
 * `self.usage`: The usage and syntax of the command. Shows up when you do `help <command>`.
 
