@@ -14,7 +14,7 @@ from common import config, log, embedMessage, category
 from discord.ext import commands
 
 ## Class setup
-class exampleCog(commands.Cog):
+class exampleCommand(commands.Cog):
     def __init__(self, bot):
         self.bot = bot
 
@@ -76,7 +76,7 @@ class exampleCog(commands.Cog):
 
 ## Allow use of cog class by main bot instance
 def setup(bot):
-    bot.add_cog(exampleCog(bot))
+    bot.add_cog(exampleCommand(bot))
 ```
 ...a bit of a wall of text, so let's break it down piece by piece
 
@@ -98,11 +98,11 @@ Starting off easy, this is where you should put your imports. In this case, we a
 
 ```
 ## Class setup
-class exampleCog(commands.Cog):
+class exampleCommand(commands.Cog):
     def __init__(self, bot):
         self.bot = bot
 ```
-This defines what the class is called (which is also what is shown in the help command) and lets us refer to the bot later in the file as `self.bot`.
+This defines what the class is called, which should be kept the same as the command name unless you don't want this command to show up in help. It lets us refer to the bot later in the file as `self.bot`.
 
 <br />
 
@@ -228,7 +228,7 @@ This part checks to make sure that the message sent wasn't a message sent by the
 ```
 ## Allow use of cog class by main bot instance
 def setup(bot):
-    bot.add_cog(exampleCog(bot))
+    bot.add_cog(exampleCommand(bot))
 ```
 The last part, this finalizes the cog, allowing it to be used by the bot.
 
