@@ -168,7 +168,8 @@ This if statement checks to see if `arg1` is 9, and `arg2` is 10. If both are, i
 * `body`: A list of entries, they should be separated by `<hr>`, follows the same order as `sections`.
 * `color` or `colour`: A discord.Colour object that overrides the default color, which is the vertical bar on the left of the embed.
 * `url`: A webpage to link to.
-* `thumbnail`: A boolean. If true, displays the image defined in `config.yaml`.
+* `thumbnail`: This should be a link/url to an image. It will be displayed small at the top right of the embed.
+* `image`: This should be a link/url to an image. It will be displayed large at the bottom of the embed
 * `footer`: Some text to put at the bottom of the embed.
 
 <br />
